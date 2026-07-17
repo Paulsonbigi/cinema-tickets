@@ -1,0 +1,20 @@
+{
+  "name": "cinema-tickets-javascript",
+  "description": "This is a coding exercise which will allow you to demonstrate how you code and your approach to a given problem.",
+  "version": "1.0.1",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "type": "module",
+  "scripts": {
+    "test:unit": "node --test test/unit/InvalidPurchaseException.test.js test/unit/PurchaseValidator.test.js test/unit/TicketCalculator.test.js test/unit/TicketService.test.js test/unit/TicketTypeRequest.test.js",
+    "test:feature": "cucumber-js",
+    "test:all": "npm run test:unit && npm run test:feature"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "chai": "^5.1.2",
+    "sinon": "^19.0.2",
+    "sinon-chai": "^4.0.0"
+  }
+}
