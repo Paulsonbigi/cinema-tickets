@@ -1,11 +1,5 @@
 import { TICKET_TYPES } from './constants.js';
 
-/**
- * Immutable value object representing a request for some number of tickets of a
- * single type. It refuses to exist in an invalid state: an unknown type or a
- * non-positive ticket count throws at construction, and the instance is frozen
- * so it cannot be mutated afterwards.
- */
 export default class TicketTypeRequest {
   #type;
 
